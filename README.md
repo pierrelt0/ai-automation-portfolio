@@ -1,4 +1,4 @@
-# Pierre Dany Lteif — AI Automation Developer
+# Pierre Lteif — AI Automation Developer
 
 I build practical AI-assisted workflows, bilingual business tools and API integrations that help teams reduce repetitive work while keeping important decisions under human control.
 
